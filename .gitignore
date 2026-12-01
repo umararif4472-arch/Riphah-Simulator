@@ -45,3 +45,5 @@ Thumbs.db
 # Test output
 /test-results/
 .github/
+Blender Models/Map/Riphah_Campus_Reviewed_v43.blend
+*.blend1
